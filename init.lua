@@ -817,7 +817,7 @@ do
   --  See `:help lsp-config` for information about keys and how to configure
   ---@type table<string, vim.lsp.Config>
   local servers = {
-    asm_lsp = {},
+    -- asm_lsp = {}, doesn't support OpenSSL 4.1.x, so disabling for now
     bashls = {},
     clangd = {},
     docker_compose_language_service = {},
